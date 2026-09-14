@@ -13,7 +13,7 @@ import org.springframework.stereotype.Component;
 @Slf4j
 public class LoggingAspect {
 
-    @Pointcut("execution(* com.volt.user_service.*.*(..))")
+    @Pointcut("execution(* com.volt.user_service..*(..))")
     public void serviceMethods(){
 
     }

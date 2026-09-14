@@ -14,10 +14,10 @@ import java.util.concurrent.TimeUnit;
 @Slf4j
 public class ExecutionTimeAspect {
 
-    @Pointcut("execution(* com.volt.user_servioce.controller.*.*(..))")
+    @Pointcut("execution(* com.volt.user_service.controller.*.*(..))")
     public void controllerAspect() {}
 
-    @Around("controllerMethods()")
+    @Around("controllerAspect()")
     public Object controllerMethods(ProceedingJoinPoint pjp) throws Throwable {
         long start = System.nanoTime();
         try {
